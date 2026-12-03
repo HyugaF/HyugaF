@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌸 Hiiii~ I'm Hyuga! ❄️
+# 🌸 Hiiii~ I'm Hyuga! 
 ### *"Planting the Seed of Memory, so flowers of the past may bloom tomorrow..."* 
 
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHNwbGEzeXI1Mnd6djY0Nmt2anNiYmJhMGhkZG84dTkydXV4cjkwbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9LTsNQjU4ZL8qdZMkl/giphy.gif" width="350" alt="Cyrene GIF"/>
@@ -27,7 +27,7 @@
   </picture>
 </h1>
 
-### ❄️ About Me (୨୧•͈ᴗ•͈) ( He / Him )
+### About Me (୨୧•͈ᴗ•͈) ( He / Him )
 
 * 🏹 **Current Focus:** Building awesome web apps and exploring new frameworks.
 * 🌱 **Currently Learning:** C++, React, Node.js, & AI
@@ -64,12 +64,32 @@ Aku lagi memperdalam C++, React, Node.js, dan AI.
 
 ---
 
-### ✨ GitHub Stats & Activity 
+### GitHub Stats & Activity 
 
 <p align="center">
   <a href="https://github.com/HyugaF?tab=overview"><img src="https://github-readme-stats-fast.vercel.app/api?username=HyugaF&amp;show_icons=true&amp;disable_animations=true&amp;bg_color=21152e&amp;border_color=9e668f&amp;title_color=ffcee2&amp;text_color=f5eafa&amp;icon_color=b8e3ff&amp;custom_title=Farrel%20di%20GitHub" width="406" alt="Statistik publik GitHub Farrel, termasuk commit dan pull request."></a>
   <a href="https://github.com/HyugaF?tab=repositories"><img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=HyugaF&amp;layout=compact&amp;card_width=400&amp;langs_count=6&amp;disable_animations=true&amp;bg_color=21152e&amp;border_color=9e668f&amp;title_color=ffcee2&amp;text_color=f5eafa&amp;custom_title=Bahasa%20di%20repositori" width="406" alt="Bahasa yang paling banyak muncul di repositori publik HyugaF."></a>
 </p>
+
+
+---
+### Check This Out
+<a href="https://github.com/HyugaF/SNBTSEKAI"><img src="./assets/cyrene/project-snbt.webp" width="920" alt="SNBT Sekai, perpustakaan materi SNBT. Buka repositori."></a>
+
+<p align="center">
+  <a href="https://github.com/HyugaF/EventTrackerBot"><img src="./assets/cyrene/project-event.webp" width="418" alt="EventTrackerBot, bot penyinkron jadwal Discord. Buka repositori."></a>
+  <a href="https://github.com/HyugaF/5etools-BahasaIndonesia"><img src="./assets/cyrene/project-5etools.webp" width="418" alt="5eTools Bahasa Indonesia, fork komunitas untuk lokalisasi antarmuka. Buka repositori."></a>
+</p>
+
+
+<details>
+<summary>Eksperimen lain</summary>
+
+- **ShardForge** mengonversi monster, mantra, item, atau kelas dari 5eTools ke dokumen untuk Shard Tabletop. [Repositori](https://github.com/HyugaF/ShardForge)
+- **Scientific Mountain Eruption Simulator** adalah eksperimen simulasi erupsi dan dampaknya. [Coba simulasi](https://scientific-mountain-eruption-simula.vercel.app/) · [Repositori](https://github.com/HyugaF/Scientific-MountainEruption-Simulator)
+
+</details>
+
 
 
 ---
@@ -82,7 +102,7 @@ Aku lagi memperdalam C++, React, Node.js, dan AI.
   <a href="https://twitter.com/"><img src="./assets/cyrene/badges/twitter.png" width="142" alt="Beranda X / Twitter"></a>
 </p>
 
-[Email kampus](mailto:farrelhyuga@student.uns.ac.id)
+[Reach me on Email](mailto:farrelhyuga@student.uns.ac.id)
 
 <br>
 
