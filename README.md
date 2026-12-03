@@ -20,6 +20,12 @@
 </div>
 
 ---
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cyrene/memory-atlas-still.webp">
+    <img src="./assets/cyrene/memory-atlas.webp" width="960" fetchpriority="high" alt="The Memory Atlas. Farrel Hyuga Adeyahyan, mahasiswa di Surakarta. Cyrene membuka peta bintang Amphoreus.">
+  </picture>
+</h1>
 
 ### ❄️ About Me (୨୧•͈ᴗ•͈) ( He / Him )
 
@@ -33,54 +39,50 @@
 
 ### 💻 Tech Stack 
 
-<div align="center">
+**Bahasa dan framework**
 
-**Languages & Frameworks**<br>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+<p>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/cyrene/badges/javascript.png" width="142" alt="JavaScript"></a>
+  <a href="https://www.typescriptlang.org/"><img src="./assets/cyrene/badges/typescript.png" width="142" alt="TypeScript"></a>
+  <a href="https://www.python.org/"><img src="./assets/cyrene/badges/python.png" width="142" alt="Python"></a>
+  <a href="https://dev.java/"><img src="./assets/cyrene/badges/java.png" width="142" alt="Java"></a>
+  <a href="https://react.dev/"><img src="./assets/cyrene/badges/react.png" width="142" alt="React"></a>
+  <a href="https://nextjs.org/"><img src="./assets/cyrene/badges/nextjs.png" width="142" alt="Next.js"></a>
+  <a href="https://isocpp.org/"><img src="./assets/cyrene/badges/cplusplus.png" width="142" alt="C++"></a>
+  <a href="https://nodejs.org/"><img src="./assets/cyrene/badges/nodejs.png" width="142" alt="Node.js"></a>
+</p>
 
-**Tools & Environment**<br>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
+**Desain dan alat kerja**
 
-</div>
+<p>
+  <a href="https://www.figma.com/"><img src="./assets/cyrene/badges/figma.png" width="142" alt="Figma"></a>
+  <a href="https://git-scm.com/"><img src="./assets/cyrene/badges/git.png" width="142" alt="Git"></a>
+  <a href="https://code.visualstudio.com/"><img src="./assets/cyrene/badges/vscode.png" width="142" alt="VS Code"></a>
+</p>
+
+Aku lagi memperdalam C++, React, Node.js, dan AI.
 
 ---
 
 ### ✨ GitHub Stats & Activity 
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/HyugaF?tab=overview"><img src="https://github-readme-stats-fast.vercel.app/api?username=HyugaF&amp;show_icons=true&amp;disable_animations=true&amp;bg_color=21152e&amp;border_color=9e668f&amp;title_color=ffcee2&amp;text_color=f5eafa&amp;icon_color=b8e3ff&amp;custom_title=Farrel%20di%20GitHub" width="406" alt="Statistik publik GitHub Farrel, termasuk commit dan pull request."></a>
+  <a href="https://github.com/HyugaF?tab=repositories"><img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=HyugaF&amp;layout=compact&amp;card_width=400&amp;langs_count=6&amp;disable_animations=true&amp;bg_color=21152e&amp;border_color=9e668f&amp;title_color=ffcee2&amp;text_color=f5eafa&amp;custom_title=Bahasa%20di%20repositori" width="406" alt="Bahasa yang paling banyak muncul di repositori publik HyugaF."></a>
+</p>
 
-<!-- Tampilan stats dengan tema warna transparan + Ice Blue dan Pink khas Cyrene -->
-<img src="https://github-readme-stats.vercel.app/api?username=HyugaF&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFB6C1&icon_color=87CEEB&text_color=AEEEEE" height="150" alt="GitHub Stats"/> 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HyugaF&layout=compact&hide_border=true&bg_color=00000000&title_color=FFB6C1&text_color=AEEEEE" height="150" alt="Top Languages"/>
-
-<br><br>
-<b>❄️ My Contributions ❄️</b><br><br>
-<!-- Kotak-kotak commit menggunakan WARNA HIJAU DEFAULT GITHUB -->
-<img src="https://ghchart.rshah.org/HyugaF" alt="HyugaF's Activity" />
-
-</div>
 
 ---
 
 ### 💎 Let's Connect! 
 
-<div align="center">
-  <a href="https://twitter.com/">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&color=ffb6c1" alt="Twitter"/>
-  </a>
-  <a href="https://www.linkedin.com/in/farrel-hyuga-adeyahyan-ab8479340/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&color=ffb6c1" alt="LinkedIn"/>
-  </a>
-  <a href="https://discord.com/users/715138110652022847">
-    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white&color=ffb6c1" alt="Discord"/>
-  </a>
-</div>
+<p>
+  <a href="https://www.linkedin.com/in/farrel-hyuga-adeyahyan-ab8479340/"><img src="./assets/cyrene/badges/linkedin.png" width="142" alt="LinkedIn Farrel"></a>
+  <a href="https://discord.com/users/715138110652022847"><img src="./assets/cyrene/badges/discord.png" width="142" alt="Discord Farrel"></a>
+  <a href="https://twitter.com/"><img src="./assets/cyrene/badges/twitter.png" width="142" alt="Beranda X / Twitter"></a>
+</p>
+
+[Email kampus](mailto:farrelhyuga@student.uns.ac.id)
 
 <br>
 
